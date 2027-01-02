@@ -7,7 +7,7 @@ require (
 	charm.land/lipgloss/v2 v2.1.2
 	github.com/charmbracelet/x/ansi v0.12.4
 	github.com/rivo/uniseg v0.4.7
-	github.com/urfave/cli/v3 v3.17.0
+	github.com/urfave/cli/v3 v3.17.1
 )
 
 require (
